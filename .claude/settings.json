@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Aditya\\\\Downloads\\\\flutter_algorithm_grid\\\\lib\\\\models\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Aditya\\\\Downloads\\\\flutter_algorithm_grid\\\\lib\\\\providers\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Aditya\\\\Downloads\\\\flutter_algorithm_grid\\\\lib\\\\screens\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Aditya\\\\Downloads\\\\flutter_algorithm_grid\\\\lib\\\\widgets\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"c:\\\\Users\\\\Aditya\\\\Downloads\\\\flutter_algorithm_grid\\\\lib\\\\utils\")"
+    ]
+  }
+}
